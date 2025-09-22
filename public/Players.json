@@ -1,0 +1,254 @@
+[
+  {
+    "player_id": 201,
+    "name": "Mahmudullah Riyad",
+    "team": "Minister Group Dhaka",
+    "nationality": "Bangladesh",
+    "role": "All-rounder",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 2200,
+    "price_bdt": 268078.0,
+    "stats": {
+      "matches": 14,
+      "runs_scored": 285,
+      "wickets_taken": 8,
+      "highest_score": 67,
+      "best_bowling": "2/18",
+      "strike_rate": 130.5,
+      "economy_rate": 7.5
+    }
+  },
+  {
+    "player_id": 202,
+    "name": "Faf du Plessis",
+    "team": "Comilla Victorians",
+    "nationality": "South Africa",
+    "role": "Batsman",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Legbreak",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 4500,
+    "price_bdt": 548320.5,
+    "stats": {
+      "matches": 10,
+      "runs_scored": 310,
+      "wickets_taken": 0,
+      "highest_score": 88,
+      "best_bowling": null,
+      "strike_rate": 138.9,
+      "economy_rate": null
+    }
+  },
+  {
+    "player_id": 203,
+    "name": "Mustafizur Rahman",
+    "team": "Fortune Barishal",
+    "nationality": "Bangladesh",
+    "role": "Bowler",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 3800,
+    "price_bdt": 463026.5,
+    "stats": {
+      "matches": 12,
+      "runs_scored": 25,
+      "wickets_taken": 18,
+      "highest_score": 10,
+      "best_bowling": "4/20",
+      "strike_rate": 70.0,
+      "economy_rate": 6.5
+    }
+  },
+  {
+    "player_id": 204,
+    "name": "Chris Gayle",
+    "team": "Chattogram Challengers",
+    "nationality": "West Indies",
+    "role": "Batsman",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 5000,
+    "price_bdt": 609245.0,
+    "stats": {
+      "matches": 8,
+      "runs_scored": 250,
+      "wickets_taken": 1,
+      "highest_score": 95,
+      "best_bowling": "1/5",
+      "strike_rate": 155.0,
+      "economy_rate": 8.0
+    }
+  },
+  {
+    "player_id": 205,
+    "name": "Litton Das",
+    "team": "Comilla Victorians",
+    "nationality": "Bangladesh",
+    "role": "Wicketkeeper Batsman",
+    "batting_style": "Right-hand bat",
+    "bowling_style": null,
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 2500,
+    "price_bdt": 304622.5,
+    "stats": {
+      "matches": 13,
+      "runs_scored": 290,
+      "wickets_taken": 0,
+      "highest_score": 70,
+      "best_bowling": null,
+      "strike_rate": 128.5,
+      "economy_rate": null
+    }
+  },
+  {
+    "player_id": 206,
+    "name": "Moeen Ali",
+    "team": "Fortune Barishal",
+    "nationality": "England",
+    "role": "All-rounder",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 3200,
+    "price_bdt": 389917.0,
+    "stats": {
+      "matches": 9,
+      "runs_scored": 180,
+      "wickets_taken": 10,
+      "highest_score": 55,
+      "best_bowling": "3/22",
+      "strike_rate": 140.0,
+      "economy_rate": 7.0
+    }
+  },
+  {
+    "player_id": 207,
+    "name": "Rubel Hossain",
+    "team": "Sylhet Sunrisers",
+    "nationality": "Bangladesh",
+    "role": "Bowler",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 2000,
+    "price_bdt": 243698.0,
+    "stats": {
+      "matches": 11,
+      "runs_scored": 30,
+      "wickets_taken": 14,
+      "highest_score": 15,
+      "best_bowling": "3/28",
+      "strike_rate": 80.0,
+      "economy_rate": 8.5
+    }
+  },
+  {
+    "player_id": 208,
+    "name": "Shoaib Malik",
+    "team": "Minister Group Dhaka",
+    "nationality": "Pakistan",
+    "role": "All-rounder",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 3500,
+    "price_bdt": 426471.5,
+    "stats": {
+      "matches": 10,
+      "runs_scored": 220,
+      "wickets_taken": 5,
+      "highest_score": 62,
+      "best_bowling": "2/15",
+      "strike_rate": 125.0,
+      "economy_rate": 6.9
+    }
+  },
+  {
+    "player_id": 209,
+    "name": "Afif Hossain",
+    "team": "Chattogram Challengers",
+    "nationality": "Bangladesh",
+    "role": "All-rounder",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 2800,
+    "price_bdt": 341177.5,
+    "stats": {
+      "matches": 12,
+      "runs_scored": 210,
+      "wickets_taken": 7,
+      "highest_score": 58,
+      "best_bowling": "2/12",
+      "strike_rate": 135.0,
+      "economy_rate": 7.2
+    }
+  },
+  {
+    "player_id": 210,
+    "name": "Imrul Kayes",
+    "team": "Comilla Victorians",
+    "nationality": "Bangladesh",
+    "role": "Batsman",
+    "batting_style": "Left-hand bat",
+    "bowling_style": null,
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 2400,
+    "price_bdt": 292437.5,
+    "stats": {
+      "matches": 14,
+      "runs_scored": 305,
+      "wickets_taken": 0,
+      "highest_score": 72,
+      "best_bowling": null,
+      "strike_rate": 127.0,
+      "economy_rate": null
+    }
+  },
+  {
+    "player_id": 211,
+    "name": "Dwayne Bravo",
+    "team": "Fortune Barishal",
+    "nationality": "West Indies",
+    "role": "All-rounder",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium-fast",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 3000,
+    "price_bdt": 365547.0,
+    "stats": {
+      "matches": 10,
+      "runs_scored": 150,
+      "wickets_taken": 12,
+      "highest_score": 40,
+      "best_bowling": "3/20",
+      "strike_rate": 120.0,
+      "economy_rate": 8.0
+    }
+  },
+  {
+    "player_id": 212,
+    "name": "Taskin Ahmed",
+    "team": "Sylhet Sunrisers",
+    "nationality": "Bangladesh",
+    "role": "Bowler",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm fast",
+    "image_url": "https://i.ibb.co.com/21VfJCvV/Gemini-Generated-Image-9mbbvh9mbbvh9mbb.png",
+    "price_usd": 2100,
+    "price_bdt": 255883.5,
+    "stats": {
+      "matches": 11,
+      "runs_scored": 20,
+      "wickets_taken": 16,
+      "highest_score": 8,
+      "best_bowling": "4/32",
+      "strike_rate": 65.0,
+      "economy_rate": 8.2
+    }
+  }
+]
